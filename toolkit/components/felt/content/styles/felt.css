@@ -307,6 +307,7 @@ moz-input-text::part(label) {
 }
 
 .is-hidden {
+  /* Must override display set by more specific ID selectors. */
   display: none !important;
 }
 
