@@ -8,6 +8,10 @@ support-files = ["data/**"]
 ["test_kvstore.js"]
 
 ["test_migrate_rkv.js"]
+# Bug 2105543: reopens a kvstore.sqlite created by skv through mozStorage;
+# obfsvfs treats the in-profile file as encrypted and refuses the open because
+# lockstore holds no DEK for it.
+prefs = ["security.storage.encryption.sqlite.enabled=false"]
 
 ["test_shutdown_instances.js"]
 
